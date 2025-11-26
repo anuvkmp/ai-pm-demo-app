@@ -1,0 +1,54 @@
+DEPLOYMENT_INSTRUCTIONS.txt
+
+🚀 DEPLOY TO STREAMLIT CLOUD IN 5 MINUTES
+===========================================
+
+STEP 1: CREATE GITHUB REPO
+---------------------------
+1. Go to: https://github.com/new
+2. Repository name: ai-pm-demo-app
+3. Description: AI Product Manager Demo - RAG, ML Risk Scoring & Workflows
+4. Make it PUBLIC
+5. Click "Create repository"
+
+STEP 2: UPLOAD FILES
+--------------------
+1. Download the ZIP file from this Colab
+2. Extract all files
+3. On GitHub, click "uploading an existing file"
+4. Drag and drop ALL files:
+   - app.py
+   - requirements.txt
+   - README.md
+   - .streamlit/config.toml
+5. Commit: "Initial commit - AI PM Demo App"
+
+STEP 3: DEPLOY ON STREAMLIT CLOUD
+----------------------------------
+1. Go to: https://streamlit.io/cloud
+2. Click "Sign up" or "Sign in" with GitHub
+3. Click "New app" button
+4. Configure:
+   - Repository: yourusername/ai-pm-demo-app
+   - Branch: main
+   - Main file path: app.py
+5. Click "Deploy!"
+
+Wait 2-3 minutes...
+
+✨ YOUR APP WILL BE LIVE AT:
+https://yourusername-ai-pm-demo-app.streamlit.app
+
+STEP 4: ADD TO YOUR PORTFOLIO
+------------------------------
+1. Copy the Streamlit URL
+2. Update your portfolio website with the live link
+3. Update README.md on GitHub with the live URL
+4. Post on LinkedIn with screenshots!
+
+NOTE: Keep your Streamlit app public so recruiters can access it!
+
+NEED HELP?
+----------
+Streamlit Cloud Docs: https://docs.streamlit.io/streamlit-community-cloud
+GitHub Help: https://docs.github.com/en/get-started
